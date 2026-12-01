@@ -1,36 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/css/style.css">
-    <title>Portifolio Pessoal</title>
+    <meta name="description" content="Portfólio pessoal de Gabriel Gouvea Fernandes, desenvolvedor em formação.">
+    <title>Gabriel Gouvea | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<header>
-    <h1>Portifolio</h1>
-    <h3>Sumario:</h3>
-    <hr>
-</header>
 <body>
-    <h2>Apresentação</h2>
-    <p>Olá, meu nome é Gabriel Gouvea Fernandes, atualmente tenho 17 ano e estou cursando o curso de Desenvolvimento de Sistemas do SENAI</p>
-    <p>Durante esas ultimas semanas de dedicação ao meu Projeto Integrador, mergulhei no CSS para transformar minhas ideias, projetos e até meus hobbies favoritos em uma interface web responsiva e cheia de identidade.</p>
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Ir para o início">
+            <span class="brand-mark">GG</span>
+            <span>Gabriel Gouvea</span>
+        </a>
 
-    <p>Teve desafio com animações, gradientes, fontes personalizadas e até estilização exclusiva para impressão (sim, dá para salvar meu portfólio direto em PDF pelo navegador!). 📄🖨️</p>
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#certificados">Certificados</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
 
-    <p>Dá uma olhada no resultado e me conta o que achou:</p>
+    <main>
+        <section class="hero section" id="inicio">
+            <div class="hero-copy">
+                <p class="eyebrow">Desenvolvedor em formação</p>
+                <h1>CRIANDO IDEIAS<br><span>DIGITAIS.</span></h1>
+                <p class="hero-text">Olá! Eu sou Gabriel Gouvea Fernandes, estudante do Ensino Médio e de Desenvolvimento de Sistemas no SENAI.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projetos">Ver projetos</a>
+                    <a class="button button-secondary" href="#contato">Entrar em contato</a>
+                </div>
+            </div>
 
-    <h2>Sobre mim</h2>
-    Vou começar a contar um pouco da minha historia, eu cresci em uma otima familia onde meus pais sempre 
-    <h2>Projetos</h2>
-    <h2>Habilidades</h2>
-    <h2>Conexao e redes</h2>
-    <h2>Interesses pessoais</h2>
+            <div class="portrait-frame">
+                <div class="frame-label">FOTO PROFISSIONAL</div>
+                <div class="portrait-placeholder">
+                    <span class="reticle reticle-top"></span>
+                    <span class="reticle reticle-bottom"></span>
+                    <span>SUA FOTO</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="sobre">
+            <div class="section-heading">
+                <p class="eyebrow">01 / Sobre mim</p>
+                <h2>Minha trajetória</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual">
+                    <span>ESPAÇO PARA FOTO</span>
+                </div>
+                <div class="about-copy">
+                    <p>Nasci em Americana-SP e cresci em uma família que sempre participou muito da minha vida, reunindo amigos e familiares em momentos importantes.</p>
+                    <p>Desde pequeno, tive uma paixão por tecnologia. Eu passava horas no computador da minha mãe e sempre tive facilidade para aprender sobre peças, sistemas e funcionamento de máquinas.</p>
+                    <p>Em 2019, ganhei meu primeiro notebook e comecei a mergulhar ainda mais nesse universo. Hoje, estou transformando essa curiosidade em conhecimento, desenvolvendo projetos e buscando evoluir como profissional de tecnologia.</p>
+                </div>
+            </div>
+
+            <div class="stats" aria-label="Informações rápidas">
+                <div><strong>17</strong><span>Anos</span></div>
+                <div><strong>2º</strong><span>Ano do Ensino Médio</span></div>
+                <div><strong>SENAI</strong><span>Dev. de Sistemas</span></div>
+            </div>
+        </section>
+
+        <section class="section" id="projetos">
+            <div class="section-heading">
+                <p class="eyebrow">02 / Portfólio</p>
+                <h2>Projetos selecionados</h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <span>IMAGEM DO PROJETO</span>
+                        <b>01</b>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-tag">Desenvolvimento Web</p>
+                        <h3>Concessionária</h3>
+                        <p>Descrição breve do projeto, suas principais funcionalidades e tecnologias utilizadas.</p>
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer">Ver repositório <span>↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <span>IMAGEM DO PROJETO</span>
+                        <b>02</b>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-tag">Desenvolvimento Web</p>
+                        <h3>FernanTravels</h3>
+                        <p>Descrição breve do projeto, suas principais funcionalidades e tecnologias utilizadas.</p>
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer">Ver repositório <span>↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <span>IMAGEM DO PROJETO</span>
+                        <b>03</b>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-tag">Desenvolvimento Web</p>
+                        <h3>R3M</h3>
+                        <p>Descrição breve do projeto, suas principais funcionalidades e tecnologias utilizadas.</p>
+                        <a class="project-link" href="#" target="_blank" rel="noopener noreferrer">Ver repositório <span>↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="habilidades">
+            <div class="section-heading">
+                <p class="eyebrow">03 / Arsenal</p>
+                <h2>Cursos e habilidades</h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <i class="devicon-html5-plain colored"></i>
+                    <div><h3>HTML5</h3><p>Estruturação semântica e acessível de páginas web.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-css3-plain colored"></i>
+                    <div><h3>CSS3</h3><p>Layouts responsivos, animações e interfaces modernas.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <div><h3>JavaScript</h3><p>Interatividade e lógica para aplicações front-end.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-python-plain colored"></i>
+                    <div><h3>Python</h3><p>Automação, análise de dados e desenvolvimento geral.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-php-plain colored"></i>
+                    <div><h3>PHP</h3><p>Desenvolvimento de aplicações e sistemas web.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-postgresql-plain colored"></i>
+                    <div><h3>PostgreSQL</h3><p>Modelagem e consultas em bancos relacionais.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-mongodb-plain colored"></i>
+                    <div><h3>MongoDB</h3><p>Armazenamento de dados em bancos NoSQL.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-pandas-plain colored"></i>
+                    <div><h3>Pandas</h3><p>Manipulação e análise de dados com Python.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-linux-plain"></i>
+                    <div><h3>Linux / Ubuntu</h3><p>Uso de terminal e administração básica de sistemas.</p></div>
+                </article>
+                <article class="skill-card">
+                    <i class="devicon-docker-plain colored"></i>
+                    <div><h3>Docker</h3><p>Empacotamento e execução de ambientes isolados.</p></div>
+                </article>
+            </div>
+
+            <div class="extra-skills">
+                <span>POO</span>
+                <span>Excel</span>
+                <span>Inteligência Artificial</span>
+                <span>Inglês</span>
+            </div>
+        </section>
+
+        <section class="section certificates-section" id="certificados">
+            <div class="section-heading">
+                <p class="eyebrow">04 / Conquistas</p>
+                <h2>Certificados</h2>
+            </div>
+
+            <div class="certificates-grid">
+                <article class="certificate-card"><span>SENAI / CURSO</span><h3>Nome do certificado</h3><p>Adicione aqui o nome da instituição e a data.</p></article>
+                <article class="certificate-card"><span>SENAI / CURSO</span><h3>Nome do certificado</h3><p>Adicione aqui o nome da instituição e a data.</p></article>
+                <article class="certificate-card"><span>SENAI / CURSO</span><h3>Nome do certificado</h3><p>Adicione aqui o nome da instituição e a data.</p></article>
+            </div>
+        </section>
+
+        <section class="section" id="contato">
+            <div class="contact-panel">
+                <div>
+                    <p class="eyebrow">05 / Contato</p>
+                    <h2>Vamos conversar?</h2>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:seuemail@example.com">Seu email <span>↗</span></a>
+                    <a href="tel:+5519999999999">Seu telefone <span>↗</span></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-brand">GG</div>
+        <p>Gabriel Gouvea Fernandes © 2026</p>
+    </footer>
 </body>
-<footer>
-    <hr>
-    <h2>Contatos</h2>
-    
-    <h2>Creditos</h2>
-</footer>
 </html>
