@@ -363,8 +363,17 @@ h1 span {
 }
 
 .project-card {
+    overflow: hidden;
     border: 1px solid var(--ink);
     background: rgba(232, 228, 216, 0.7);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+    transform: translateY(-8px);
+    border-color: var(--orange);
+    box-shadow: 8px 8px 0 rgba(200, 91, 50, 0.22);
 }
 
 .project-image {
@@ -374,13 +383,31 @@ h1 span {
     place-items: center;
     overflow: hidden;
     border-bottom: 1px solid var(--ink);
-    background:
-        linear-gradient(135deg, var(--olive) 0 48%, var(--olive-dark) 48% 52%, var(--ink) 52%);
+    background: var(--ink);
     color: rgba(232, 228, 216, 0.75);
     font-family: "Barlow Condensed", sans-serif;
     font-size: 14px;
     font-weight: 800;
     letter-spacing: 2px;
+}
+
+.project-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--olive) 0 48%, var(--olive-dark) 48% 52%, var(--ink) 52%);
+    transition: transform 350ms ease, filter 220ms ease;
+}
+
+.project-card:hover .project-image::before,
+.project-card:focus-within .project-image::before {
+    transform: scale(1.08);
+    filter: brightness(1.15);
+}
+
+.project-image > span,
+.project-image b {
+    z-index: 1;
 }
 
 .project-image b {
@@ -434,8 +461,35 @@ h1 span {
     text-transform: uppercase;
 }
 
+.project-link span {
+    transition: transform 180ms ease;
+}
+
+.project-card:hover .project-link,
+.project-card:focus-within .project-link {
+    color: var(--orange);
+}
+
+.project-card:hover .project-link span,
+.project-card:focus-within .project-link span {
+    transform: translate(3px, -3px);
+}
+
 .project-link:hover {
     color: var(--orange);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-image::before,
+    .project-link span {
+        transition: none;
+    }
+
+    .project-card:hover,
+    .project-card:focus-within {
+        transform: none;
+    }
 }
 
 .skills-grid {
