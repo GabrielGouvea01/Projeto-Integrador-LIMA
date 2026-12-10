@@ -48,6 +48,11 @@ Não é necessária a instalação de dependências.
 2. Abra a pasta do projeto.
 3. Abra o arquivo `index.html` em um navegador.
 
+OU
+
+Use esse link para acessar: https://gabrielgouvea01.github.io/Projeto-Integrador-LIMA/
+
+
 Também é possível usar a extensão **Live Server** no VS Code para visualizar a página e atualizar as alterações automaticamente.
 
 ## Conceitos utilizados
